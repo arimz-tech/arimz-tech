@@ -36,7 +36,7 @@
 <img src="assets/t-contact.svg" width="520" alt="Contact">
 
 <p align="center">
-<a href="mailto:armitamz28@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="Email"></a>
+<a href="mailto:armitamz1382@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="Email"></a>
 <a href="https://www.linkedin.com/in/armita-momenzadeh-113635293"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&labelColor=000000&color=22c55e" alt="LinkedIn"></a>
 <a href="https://github.com/arimz-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-000000?style=flat-square&labelColor=000000&color=b8ffe9" alt="Repositories"></a>
 </p>
