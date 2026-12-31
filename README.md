@@ -9,14 +9,11 @@
 **Languages I code in**<br>
 <img src="https://img.shields.io/badge/Python-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="Python">
 <img src="https://img.shields.io/badge/C-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="C">
-<img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="C++">
 <img src="https://img.shields.io/badge/Java-000000?style=flat-square&labelColor=000000&color=2ff5d8" alt="Java">
 
 **Security basics I'm building**<br>
 <img src="https://img.shields.io/badge/Networking-000000?style=flat-square&labelColor=000000&color=22c55e" alt="Networking">
-<img src="https://img.shields.io/badge/Linux%20command%20line-000000?style=flat-square&labelColor=000000&color=22c55e" alt="Linux command line">
-<img src="https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&labelColor=000000&color=22c55e" alt="OWASP Top 10">
-<img src="https://img.shields.io/badge/Authentication%20and%20access%20control-000000?style=flat-square&labelColor=000000&color=22c55e" alt="Authentication and access control">
+<img src="https://img.shields.io/badge/Linux%20command%20line-000000?style=flat-square&labelColor=000000&color=22c55e" alt="Linux">
 <img src="https://img.shields.io/badge/Log%20analysis-000000?style=flat-square&labelColor=000000&color=22c55e" alt="Log analysis">
 
 
